@@ -15,6 +15,7 @@ title: Sára Juhošová
       🏃‍♀️ running 
       🚴 cycling 
       🏊‍♀️ swimming
+      🥾 hiking
       🏂 snowboarding 
       ⛸️ ice skating
   * *artsy things:*
@@ -25,6 +26,7 @@ title: Sára Juhošová
       🧙 (fantasy) books
       🎲 [board games](https://boardgamegeek.com/collection/user/sarantja?sort=rank&sortdir=asc&rankobjecttype=subtype&rankobjectid=1&columns=title%7Cthumbnail%7Crank%7Crating%7Cbggrating%7Ccomment%7Ccommands&geekranks=Board%20Game%20Rank&objecttype=thing&ff=1&subtype=boardgame)
       🎮 video games
+      🧩 [logic puzzles](/suguru/)
   * *computer things:* 
       🎅 [advent of code](https://github.com/sarajuhosova/aoc)
   * *unusual things:*
