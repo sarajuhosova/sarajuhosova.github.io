@@ -26,7 +26,7 @@ BEGIN:VEVENT
 ORGANIZER;CN="Sára & Jelco":MAILTO:noreply@sarajuhosova.com
 UID:wedding-reception@sarajuhosova.com
 DTSTAMP:20261202T001900Z
-DTSTART;TZID=Europe/Amsterdam:20270205T19000
+DTSTART;TZID=Europe/Amsterdam:20270205T190000
 DTEND;TZID=Europe/Amsterdam:20270206T010000
 SUMMARY:🍻 Sára & Jelco
 LOCATION:Burgwal 18\, 2611 GJ Delft\, Netherlands
