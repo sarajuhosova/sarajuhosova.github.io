@@ -15,7 +15,7 @@ Het is redelijk spontaan, maar we willen jullie graag uitnodigen voor **onze bru
 De officiële ceremonie duurt een halfuur en vindt plaats op het [*Stadhuis van Delft*](https://maps.app.goo.gl/ekhRULsrkFuSzVKA6?g_st=ic) om 16:30.
 
 ### 🍻 Receptie
-De receptie/borrel vindt plaats in [*De Gist*](https://maps.app.goo.gl/eXU4SPmAqkV3xPmR6?g_st=ic).
+De receptie/borrel vindt plaats in (nog niet gekend).
 We starten rond 17:30, en kunnen blijven tot rond middernacht.
 Wij zorgen voor de hapjes en de drankjes.
 

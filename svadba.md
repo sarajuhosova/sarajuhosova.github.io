@@ -15,7 +15,9 @@ Tak trošku spontánne by sme Vás radi privítali na **našej svadbe**! 🤍
 Polhodinový obrad sa bude konať v [*Stadhuis Delft*](https://maps.app.goo.gl/ekhRULsrkFuSzVKA6?g_st=ic) o 16:30.
 
 ### 🍻 Oslava
-Tento “borrel” v holandskom štýle sa bude konať v [*De Gist*](https://maps.app.goo.gl/eXU4SPmAqkV3xPmR6?g_st=ic) od 17:30 a bude trvať približne do polnoci. Budú tam pre Vás nápoje a jedlo.
+Tento “borrel” v holandskom štýle sa bude konať od 17:30 a bude trvať približne do polnoci.
+Miesto oznámime čo najskôr!
+Budú tam pre Vás nápoje a jedlo.
 
 ### 💌 RSVP
 Vieme, že je to na poslednú chvíľu, ale boli by sme Vám vďační, keby ste nám vedeli čo najskôr dať vedieť, či prídete. Ak áno, dajte nám, prosím, vedieť, či prídete na obrad, na oslavu, alebo na oboje.

@@ -15,7 +15,9 @@ At a slight spur of the moment, we would love to welcome you at **our wedding**!
 The official half-hour ceremony will take place in [*Stadhuis Delft*](https://maps.app.goo.gl/ekhRULsrkFuSzVKA6?g_st=ic) at 16:30.
 
 ### 🍻 Reception
-The celebratory Dutch-style “borrel” will take place at [*De Gist*](https://maps.app.goo.gl/eXU4SPmAqkV3xPmR6?g_st=ic) from 17:30, and will last until about midnight. We will provide food and drinks.
+The celebratory Dutch-style “borrel” will take place from 17:30, and will last until about midnight.
+Location is to-be-determined.
+We will provide food and drinks.
 
 ### 💌 RSVP
 We know this is very last minute, but please let us know as soon as possible whether you will be able to make it! We would also like to know whether you will attend the ceremony, the reception, or both!
