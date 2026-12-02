@@ -7,7 +7,7 @@ Beste vrienden en familie,
 
 Het is redelijk spontaan, maar we willen jullie graag uitnodigen voor **onze bruiloft**! 🤍
 
-📅 vrijdag, 5 februari 2027
+📅 Vrijdag, 5 februari 2027
 <br>
 📍 Delft
 

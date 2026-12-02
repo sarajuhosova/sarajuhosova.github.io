@@ -7,7 +7,7 @@ Milí priatelia a rodinka,
 
 Tak trošku spontánne by sme Vás radi privítali na **našej svadbe**! 🤍
 
-📅 piatok, 5. februára 2027
+📅 Piatok, 5. februára 2027
 <br>
 📍 Delft, Holandsko
 
