@@ -44,5 +44,7 @@ Najviac sa budeme tešiť, ak sa Vám podarí prísť osláviť to s nami, neoč
 Ak máte akékoľvek iné otázky, môžete sa nám ozvať na telefónne čísla v pozvánke.
 
 S láskou,
+<br>
 *Sára & Jelco*
+<br>
 ♥️

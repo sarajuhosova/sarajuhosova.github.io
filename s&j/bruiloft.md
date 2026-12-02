@@ -48,5 +48,7 @@ We zijn ontzettend blij dat je er bij wilt zijn, cadeau’s zijn niet nodig!
 Bij vragen kun je ons op de telefoonnummers uit de uitnodiging bereiken.
 
 Liefs,
+<br>
 *Sára & Jelco*
+<br>
 ♥️

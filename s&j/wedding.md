@@ -46,5 +46,7 @@ We are more than happy if you simply show up and celebrate with us, we do not ex
 If you have any other questions, you can reach out to us using the phone numbers provided in your invite.
 
 With love,
+<br>
 *Sára & Jelco*
+<br>
 ♥️
