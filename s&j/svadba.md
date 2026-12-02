@@ -3,7 +3,7 @@ layout: wedding
 title: Sára & Jelco
 ---
 
-Milá rodinka,
+Milí priatelia a rodinka,
 
 Tak trošku spontánne by sme Vás radi privítali na **našej svadbe**! 🤍
 
