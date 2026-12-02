@@ -7,17 +7,25 @@ Dear friends and family,
 
 At a slight spur of the moment, we would love to welcome you at **our wedding**! 🤍
 
-📅 Thursday, 4 February 2027
+📅 Friday, 5 February 2027
 <br>
 📍 Delft, The Netherlands
 
+
+🗓️ [Download the digital calendar events here!](./wedding.ics)
+<!-- <br>
+or copy this link if clicking does not work:
+<br>
+<code style="background-color: white; padding: .2em 1em; border-radius: 4px;">{{ site.url }}/s&j/wedding.ics</code> -->
+
 ### 💍 Ceremony
-The official half-hour ceremony will take place in [*Stadhuis Delft*](https://maps.app.goo.gl/ekhRULsrkFuSzVKA6?g_st=ic) at 16:30.
+The official ceremony will take place in [*Stadhuis Delft*](https://maps.app.goo.gl/ekhRULsrkFuSzVKA6?g_st=ic) at 17:45.
 
 ### 🍻 Reception
-The celebratory Dutch-style “borrel” will take place from 17:30, and will last until about midnight.
-Location is to-be-determined.
-We will provide food and drinks.
+The celebratory Dutch-style “borrel” will take place at [**the pop-up location** of *De Gist*](https://maps.app.goo.gl/DbZqGS2hj94QVRSX9?g_st=ic) from 19:00 until 1:00.
+We will provide drinks and snacks.
+
+⚠️ **Warning:** The reception is at the **pop-up location** of *De Gist* on [Burgwal 16](https://maps.app.goo.gl/DbZqGS2hj94QVRSX9?g_st=ic).
 
 ### 💌 RSVP
 We know this is very last minute, but please let us know as soon as possible whether you will be able to make it! We would also like to know whether you will attend the ceremony, the reception, or both!

@@ -7,17 +7,18 @@ Milá rodinka,
 
 Tak trošku spontánne by sme Vás radi privítali na **našej svadbe**! 🤍
 
-📅 štvrtok 4. februára 2027
+📅 piatok, 5. februára 2027
 <br>
 📍 Delft, Holandsko
 
+🗓️ [Tu si stiahnite udalosti do digitálneho kalendára!](./wedding.ics)
+
 ### 💍 Obrad
-Polhodinový obrad sa bude konať v [*Stadhuis Delft*](https://maps.app.goo.gl/ekhRULsrkFuSzVKA6?g_st=ic) o 16:30.
+Obrad sa bude konať v [*Stadhuis Delft*](https://maps.app.goo.gl/ekhRULsrkFuSzVKA6?g_st=ic) o 17:45.
 
 ### 🍻 Oslava
-Tento “borrel” v holandskom štýle sa bude konať od 17:30 a bude trvať približne do polnoci.
-Miesto oznámime čo najskôr!
-Budú tam pre Vás nápoje a jedlo.
+Tento “borrel” v holandskom štýle sa bude konať na [*Burgwal 16*](https://maps.app.goo.gl/DbZqGS2hj94QVRSX9?g_st=ic) od 19:00 do 1:00.
+Budú tam pre Vás nápoje a krčmové jedlo (na štýľ hranoliek).
 
 ### 💌 RSVP
 Vieme, že je to na poslednú chvíľu, ale boli by sme Vám vďační, keby ste nám vedeli čo najskôr dať vedieť, či prídete. Ak áno, dajte nám, prosím, vedieť, či prídete na obrad, na oslavu, alebo na oboje.
