@@ -31,13 +31,4 @@ DTEND;TZID=Europe/Amsterdam:20270205T184500
 SUMMARY:💍 Sára & Jelco
 LOCATION:Stadhuis Delft\, Markt 87\, 2611 GS Delft\, Netherlands
 END:VEVENT
-BEGIN:VEVENT
-ORGANIZER;CN="Sára & Jelco":MAILTO:noreply@sarajuhosova.com
-UID:wedding-reception@sarajuhosova.com
-DTSTAMP:20261202T001900Z
-DTSTART;TZID=Europe/Amsterdam:20270205T19000
-DTEND;TZID=Europe/Amsterdam:20270206T100000
-SUMMARY:🍻 Sára & Jelco
-LOCATION:Burgwal 16\, 2611 GJ Delft\, Netherlands
-END:VEVENT
 END:VCALENDAR

@@ -43,6 +43,13 @@ td {
     text-align: center;
 }
 
+.calendar {
+    width: 100%;
+    text-align: right;
+    
+    font-size: .8em;
+}
+
 @media (max-width: 960px)  {
     body {
         width: 90%;
