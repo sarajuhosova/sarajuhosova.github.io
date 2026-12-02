@@ -27,9 +27,16 @@ body {
     text-decoration: none;
 }
 
-.header {
-    font-weight: 900;
-    font-size: 4em;
+.cover {
+    background-color: white;
+
+    margin: 1em 0;
+    padding: 1em;
+    line-height: 0
+}
+
+img {
+    width: 100%;
 }
 
 table {
@@ -62,5 +69,9 @@ td {
     .header {
         font-weight: 900;
         font-size: 3em;
+    }
+
+    .cover {
+        padding: .5em;
     }
 }

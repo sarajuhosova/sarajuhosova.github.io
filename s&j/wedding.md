@@ -23,7 +23,7 @@ The official ceremony will take place in [*Stadhuis Delft*](https://maps.app.goo
 The celebratory Dutch-style “borrel” will take place at [**the pop-up location** of *De Gist*](https://maps.app.goo.gl/DbZqGS2hj94QVRSX9?g_st=ic) from 19:00 until 1:00.
 We will provide drinks and snacks.
 
-⚠️ **Warning:** The reception is at the **pop-up location** of *De Gist* on [Burgwal 16](https://maps.app.goo.gl/DbZqGS2hj94QVRSX9?g_st=ic).
+⚠️ **Warning:** The reception is at the **pop-up location** of *De Gist* on [Burgwal 18](https://maps.app.goo.gl/DbZqGS2hj94QVRSX9?g_st=ic).
 
 <p class="calendar">
     <a href="./reception.ics">Download the digital calendar event here!</a>

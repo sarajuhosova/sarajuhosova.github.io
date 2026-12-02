@@ -24,7 +24,7 @@ De receptie/borrel vindt plaats in de [**pop-up locatie** van *De Gist*](https:/
 We starten rond 19:00, en kunnen tot rond 1:00 blijven.
 Wij zorgen voor de hapjes en de drankjes.
 
-⚠️ **Waarschuwing:** De receptie vindt plaats in de **pop-up location** van *De Gist* op [Burgwal 16](https://maps.app.goo.gl/DbZqGS2hj94QVRSX9?g_st=ic).
+⚠️ **Waarschuwing:** De receptie vindt plaats in de **pop-up location** van *De Gist* op [Burgwal 18](https://maps.app.goo.gl/DbZqGS2hj94QVRSX9?g_st=ic).
 
 <p class="calendar">
     <a href="./reception.ics">Download hier het event voor in je digitale agenda!</a>

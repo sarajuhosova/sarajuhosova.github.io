@@ -20,7 +20,7 @@ Obrad sa bude konať v [*Stadhuis Delft*](https://maps.app.goo.gl/ekhRULsrkFuSzV
 </p>
 
 ### 🍻 Oslava
-Tento “borrel” v holandskom štýle sa bude konať na [*Burgwal 16*](https://maps.app.goo.gl/DbZqGS2hj94QVRSX9?g_st=ic) od 19:00 do 1:00.
+Tento “borrel” v holandskom štýle sa bude konať na [*Burgwal 18*](https://maps.app.goo.gl/DbZqGS2hj94QVRSX9?g_st=ic) od 19:00 do 1:00.
 Budú tam pre Vás nápoje a krčmové jedlo (na štýľ hranoliek).
 
 <p class="calendar">
