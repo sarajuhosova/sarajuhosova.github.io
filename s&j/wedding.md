@@ -1,6 +1,8 @@
 ---
 layout: wedding
 title: Sára & Jelco
+redirect_from:
+    - /s&j/
 ---
 
 Dear friends and family,
