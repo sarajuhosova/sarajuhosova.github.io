@@ -1,11 +1,16 @@
-- id: graffe
-  title: GRaffe
-  description: A graph definition language
-  image: /assets/images/projects/graffe.png
+- id: library
+  title: Sára's Library
+  description: An overview of all the books <br> in my personal library
+  image: /assets/images/projects/bookshelf.png
   image-source:
-    author: surang
-    link: https://www.flaticon.com/free-icon/giraffe_2395826
-  link: https://github.com/sarajuhosova/graffe
+    author: Magnific
+    link: https://www.flaticon.com/free-icon/bookshelf_3038168
+  link: /library
+- id: av40schedule
+  title: AV'40 Training Scheme
+  description: An overview of the training scheme <br> for <a href="https://av40.nl">AV'40</a>
+  image: /assets/images/projects/av40.png
+  link: https://sarajuhosova.com/av40-schedule
 - id: suguru
   title: Suguru
   description: A Jigsaw Sudoku puzzle <br> (a.k.a. Tectonic or Suguru)
@@ -14,3 +19,11 @@
     author: Freepik
     link: https://www.flaticon.com/free-icon/sudoku_3269927
   link: https://sarajuhosova.com/suguru/
+# - id: graffe
+#   title: GRaffe
+#   description: A graph definition language
+#   image: /assets/images/projects/graffe.png
+#   image-source:
+#     author: surang
+#     link: https://www.flaticon.com/free-icon/giraffe_2395826
+#   link: https://github.com/sarajuhosova/graffe

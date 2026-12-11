@@ -1,15 +1,15 @@
+- id: projects
+  title: Projects
+  emoji: 🛠️
 - id: research
   title: Research
   emoji: 🧪
-# - id: projects
-#   title: Projects
-#   emoji: 🛠️
 - id: students
   title: Students
   emoji: 🧑‍🎓
-- id: blog
-  title: Personal Blog
-  emoji: 🖋️
+# - id: blog
+#   title: Personal Blog
+#   emoji: 🖋️
 - id: pictures
   title: Pretty Pictures
   subtitle: by me
