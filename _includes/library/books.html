@@ -1,0 +1,19 @@
+<h1>{{ page.title }}</h1>
+
+{% assign books = site.data.books.library | where_exp: "book", "book.metadata.language == include.lang" %}
+
+<input type="text" id="search-bar"/>
+<button id="search" onclick="search()">Search</button>
+<button id="clear" onclick="all()">Clear</button>
+
+<table class="books">
+    {% for book in books %}
+    <tr class="book">
+        <td class="num">{{ book.series.number}}</td>
+        <td class="title">{{ book.title }}</td>
+        <td class="authors">{{ book.authors | join: "<br>" }}</td>
+        <td class="universe">{{ book.universe }}</td>
+        <td class="series">{{ book.series.name }}</td>
+    </tr>
+    {% endfor %}
+</table>
