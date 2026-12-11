@@ -20,7 +20,7 @@ title: Sára Juhošová
       ⛸️ ice skating
   * *artsy things:*
       🎨 [drawing](https://www.instagram.com/sarantja/)
-      📷 [photos](#pictures)
+      📷 [photos](/gallery)
       🤘 [music](https://open.spotify.com/user/vuyp6at3dk8xr9z9mkxhyj6wa?si=4e34d35614114eb9)
   * *nerdy things:*
       🧙 [(fantasy) books](/library)

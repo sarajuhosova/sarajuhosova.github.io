@@ -5,13 +5,10 @@
 
     <link rel="stylesheet" href="/assets/css/styles.css">
     <script type="text/javascript" src="/assets/js/books.js"></script>
-    <script type="text/javascript">
-        data = {{ site.data.books }}
-    </script>
   </head>
   <body>
     <div class="about">
-      {% include about.html toc="library/toc.html"%}
+      {% include about.html toc="library/toc.html" %}
     </div>
     <div class="content">
       {{ content }}

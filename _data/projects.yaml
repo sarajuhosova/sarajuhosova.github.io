@@ -1,3 +1,8 @@
+- id: av40schedule
+  title: AV'40 Training Scheme
+  description: An overview of the training scheme <br> for <a href="https://av40.nl">AV'40</a>
+  image: /assets/images/projects/av40.png
+  link: https://sarajuhosova.com/av40-schedule
 - id: library
   title: Sára's Library
   description: An overview of all the books <br> in my personal library
@@ -6,11 +11,14 @@
     author: Magnific
     link: https://www.flaticon.com/free-icon/bookshelf_3038168
   link: /library
-- id: av40schedule
-  title: AV'40 Training Scheme
-  description: An overview of the training scheme <br> for <a href="https://av40.nl">AV'40</a>
-  image: /assets/images/projects/av40.png
-  link: https://sarajuhosova.com/av40-schedule
+- id: gallery
+  title: Sára's Gallery
+  description: An gallery of pretty pictures <br> I've taken over the years
+  image: /assets/images/projects/gallery.png
+  image-source:
+    author: Magnific
+    link: https://www.flaticon.com/free-icon/gallery_1375106
+  link: /gallery
 - id: suguru
   title: Suguru
   description: A Jigsaw Sudoku puzzle <br> (a.k.a. Tectonic or Suguru)

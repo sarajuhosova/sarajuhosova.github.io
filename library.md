@@ -3,7 +3,7 @@ layout: books
 title: Sára's Library
 ---
 
-<h1>{{ page.title }}</h1>
+# {{ page.title }}
 
 <div class="book-search">
     <input type="text" id="search-bar" placeholder="Search here..."/>

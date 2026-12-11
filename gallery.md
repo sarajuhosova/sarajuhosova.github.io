@@ -1,3 +1,10 @@
+---
+layout: gallery
+title: Sára's Gallery
+---
+
+# {{ page.title }}
+
 <div class="picture-grid">
 
     {% for picture in site.data.pictures %}
