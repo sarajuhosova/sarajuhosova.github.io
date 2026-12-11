@@ -1,21 +1,32 @@
 // helper --------------------------------------------
 const data = {
-    table: null,
-    books: null
+    languages: ['en', 'sk', 'nl', 'de'],
+    tables: {
+        en: null,
+        sk: null,
+        nl: null,
+        de: null,
+    },
+    books: {
+        en: null,
+        sk: null,
+        nl: null,
+        de: null,
+    },
 }
 
-function getTable() {
-    if (!data.table) {
-        data.table = document.querySelector('table.books').tBodies[0]
+function getTable(lang) {
+    if (!data.tables[lang]) {
+        data.tables[lang] = document.querySelector('table.books#' + lang).tBodies[0]
     }
-    return data.table
+    return data.tables[lang]
 }
 
-function getBooks() {
-    if (!data.books) {
-        data.books = [...getTable().querySelectorAll('tr.book')]
+function getBooks(lang) {
+    if (!data.books[lang]) {
+        data.books[lang] = [...getTable(lang).querySelectorAll('tr.book')]
     }
-    return data.books
+    return data.books[lang]
 }
 
 // cells ---------------------------------------------
@@ -50,17 +61,23 @@ function matches(searchTerm, book) {
 function search() {
     const term = document.getElementById("search-bar").value.toLowerCase()
 
-    for (const book of getBooks()) {
+    for (const lang of data.languages) {
+        for (const book of getBooks(lang)) { 
         if (!matches(term, book)) {
             book.style.display = 'none'
         } else {
             book.style.display = 'table-row'
         }
+        }
     }
 }
 
 function all() {
-    for (const book of getBooks()) { book.style.display = 'table-row' }
+    for (const lang of data.languages) {
+        for (const book of getBooks(lang)) { 
+            book.style.display = 'table-row'
+        }
+    }
     document.getElementById("search-bar").value = ''
 }
 
@@ -96,7 +113,7 @@ function compareCellNum(column, a, b) {
     )
 }
 
-// sort: universe; series; language; series number; author; title
+// sort: universe; series; series number; author; title
 function sortBooks(a, b) {
     // universe
     const universe = compareCell('universe', a, b)
@@ -116,7 +133,9 @@ function sortBooks(a, b) {
 
 // main ----------------------------------------------
 document.addEventListener("DOMContentLoaded", function () {
-    const books = getBooks()
-    books.sort(sortBooks)
-    getTable().append(...books);
+    for (const lang of data.languages) {
+        const books = getBooks(lang)
+        books.sort(sortBooks)
+        getTable(lang).append(...books);
+    }
 })
