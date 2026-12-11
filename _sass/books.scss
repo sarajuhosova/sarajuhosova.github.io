@@ -1,10 +1,118 @@
 @use "color" as *;
 
+.book-search {
+    width: 100%;
+}
+
+.book-search #search-bar {
+    width: 60%;
+    height: 2em;
+    padding: 0 1em;
+
+    border: 1px solid $main;
+    border-radius: 0;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.book-search button {
+    width: 18%;
+    height: 2em;
+
+    border: 1px solid $main;
+    background-color: white;
+    color: $main;
+}
+
+.book-search button:hover {
+    background-color: $main;
+    color: white;
+}
+
+.book-search #go {
+    border-radius: 0;
+}
+
+.book-search #clear {
+    border-radius: 0;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
 .books {
+    margin: 1em 0;
+    width: 100%;
+
+    background-color: $main-light;
     border-radius: 5px;
-    border: 1px solid black;
 }
 
 .books tr {
     height: 2em;
+}
+
+.books td {
+    padding: 0 1em;
+}
+
+.books .title {
+    width: 35%;
+    text-align: right;
+}
+
+.books .authors {
+    width: 20%;
+    color: $highlight;
+}
+
+.books .series {
+    width: 20%;
+    text-align: right;
+}
+
+.books .num {
+    width: 5%;
+}
+
+.books .universe {
+    width: 20%;
+    color: $highlight;
+}
+
+@media (max-width: 960px)  {
+    .book-search #search-bar {
+        height: 3em;
+        width: 90%;
+        border-radius: 5px;
+    }
+
+    .book-search button {
+        margin-top: .5em;
+        width: 49%;
+    }
+
+    .book-search #go {
+        border-top-left-radius: 5px;
+        border-bottom-left-radius: 5px;
+    }
+
+    .books .title {
+        width: 50%;
+    }
+
+    .books .authors {
+        width: 50%;
+    }
+
+    .books .series {
+        display: none;
+    }
+
+    .books .num {
+        display: none;
+    }
+
+    .books .universe {
+        display: none;
+    }
 }

@@ -894,6 +894,54 @@
     genres:
       - "Fantasy"
     language: en
+- title: "The Tales of Beedle the Bard"
+  authors:
+    - "J. K. Rowling"
+  universe: "Wizarding World"
+  metadata:
+    genres:
+      - "Fantasy"
+    language: en
+- title: "Quidditch Through the Ages"
+  authors:
+    - "J. K. Rowling"
+  universe: "Wizarding World"
+  series:
+    name: "Hogwarts Library"
+  metadata:
+    genres:
+      - "Fantasy"
+    language: en
+- title: "Fantastic Beasts and Where to Find Them"
+  authors:
+    - "J. K. Rowling"
+  universe: "Wizarding World"
+  series:
+    name: "Hogwarts Library"
+  metadata:
+    genres:
+      - "Fantasy"
+    language: en
+- title: "Harry Potter and the Cursed Child"
+  authors:
+    - "J. K. Rowling"
+    - "John Tiffany"
+    - "Jack Thorne"
+  universe: "Wizarding World"
+  metadata:
+    genres:
+      - "Fantasy"
+      - "Theatre Play"
+    language: en
+- title: "Fantastic Beasts and Where to Find Them: The Original Screenplay"
+  authors:
+    - "J. K. Rowling"
+  universe: "Wizarding World"
+  metadata:
+    genres:
+      - "Fantasy"
+      - "Screenplay"
+    language: en
 - title: "Harry Potter a Dary smrti"
   authors:
     - "J. K. Rowling"

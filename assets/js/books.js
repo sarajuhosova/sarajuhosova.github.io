@@ -59,7 +59,7 @@ function matches(searchTerm, book) {
 }
 
 function search() {
-    const term = document.getElementById("search-bar").value.toLowerCase()
+    const term = document.getElementById("search-bar").value
 
     for (const lang of data.languages) {
         for (const book of getBooks(lang)) { 
@@ -138,4 +138,14 @@ document.addEventListener("DOMContentLoaded", function () {
         books.sort(sortBooks)
         getTable(lang).append(...books);
     }
+
+    const input = document.getElementById("search-bar");
+    input.addEventListener("keypress", function(event) {
+        if (event.key === "Enter") {
+            // Cancel the default action, if needed
+            event.preventDefault();
+            // Trigger the button element with a click
+            document.getElementById("go").click();
+        }
+    }); 
 })
