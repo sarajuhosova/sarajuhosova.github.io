@@ -8,7 +8,7 @@ title: Sára's Library
 <div class="search">
     <input type="text" id="search-bar"/>
     <button id="go" onclick="search()">Search</button>
-    <button id="clear" onclick="all()">Clear</button>
+    <button id="clear" onclick="showAll()">Clear</button>
 </div>
 
 {% assign english = site.data.books.library | where_exp: "book", "book.metadata.language == 'en'" %}

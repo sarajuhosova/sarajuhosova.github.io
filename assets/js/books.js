@@ -72,7 +72,7 @@ function search() {
     }
 }
 
-function all() {
+function showAll() {
     for (const lang of data.languages) {
         for (const book of getBooks(lang)) { 
             book.style.display = 'table-row'
