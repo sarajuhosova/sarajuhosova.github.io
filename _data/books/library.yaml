@@ -1,3 +1,4 @@
+- title: "Test"
 - title: "The Eye of the World"
   authors:
     - "Robert Jordan"
@@ -2227,7 +2228,6 @@
       - "Arts & Crafts"
     format: hardcover
     language: en
-- title: ""
 - title: "Polaroid: The Missing Manual"
   authors:
     - "Rhiannon Adam"
@@ -2241,6 +2241,7 @@
     genres:
       - "History"
     format: hardcover
+    language: sk
 - title: "The Complete Urban Sketching Companion"
   authors:
     - "Gabriel Campanario"
@@ -2383,3 +2384,91 @@
       - "Science Fiction"
     format: paperback
     language: sk
+- title: "Dungeon Crawler Carl"
+  authors:
+    - "Matt Dinniman"
+  series:
+    name: "Dungeon Crawler Carl"
+    number: 1
+  metadata:
+    genres:
+      - "LitRPG"
+    format: paperback
+    language: en
+- title: "Carl's Doomsday Scenario"
+  authors:
+    - "Matt Dinniman"
+  series:
+    name: "Dungeon Crawler Carl"
+    number: 2
+  metadata:
+    genres:
+      - "LitRPG"
+    format: e-book
+    language: en
+- title: "The Dungeon Anarchist's Cookbook"
+  authors:
+    - "Matt Dinniman"
+  series:
+    name: "Dungeon Crawler Carl"
+    number: 3
+  metadata:
+    genres:
+      - "LitRPG"
+    format: e-book
+    language: en
+- title: "The Gate of the Feral Gods"
+  authors:
+    - "Matt Dinniman"
+  series:
+    name: "Dungeon Crawler Carl"
+    number: 4
+  metadata:
+    genres:
+      - "LitRPG"
+    format: e-book
+    language: en
+- title: "The Butcher's Masquerade"
+  authors:
+    - "Matt Dinniman"
+  series:
+    name: "Dungeon Crawler Carl"
+    number: 5
+  metadata:
+    genres:
+      - "LitRPG"
+    format: e-book
+    language: en
+- title: "The Eye of the Bedlam Bride"
+  authors:
+    - "Matt Dinniman"
+  series:
+    name: "Dungeon Crawler Carl"
+    number: 6
+  metadata:
+    genres:
+      - "LitRPG"
+    format: e-book
+    language: en
+- title: "Blightfall"
+  authors:
+    - "Brandon Sanderson"
+    - "Janci Patterson"
+  universe: Cytoverse
+  metadata:
+    genres:
+      - "Science Fiction"
+    format: paperback
+    language: en
+- title: "The Fires of December"
+  authors:
+    - "Brandon Sanderson"
+  universe: Cosmere
+  series:
+    name: "Hoid's Travails"
+    number: 3
+  metadata:
+    genres:
+      - "Science Fiction"
+    format: paperback
+    language: en

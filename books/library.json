@@ -1,0 +1,13 @@
+---
+layout: none
+---
+
+[
+  {%- assign books = site.data.books.library -%}
+  {%- assign fst = books[0] -%}
+  {% include book.json book=fst %}
+  {%- assign books = books | shift -%}
+  {%- for book in books -%}
+  , {% include book.json book=book %}
+  {%- endfor -%}
+]

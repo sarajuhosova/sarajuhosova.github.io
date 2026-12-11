@@ -1,0 +1,12 @@
+{%- if include.items | size > 0 -%}
+[
+    {%- assign fst = include.items[0] -%}
+    "{{- fst -}}"
+    {%- assign items = include.items | shift -%}
+    {%- for item in items -%}
+    , "{{- item -}}"
+    {%- endfor -%}
+]
+{%- else -%}
+[]
+{%- endif -%}
