@@ -1,0 +1,14 @@
+---
+layout: books
+title: Sára's Library
+---
+
+<h1>Sára's Library</h1>
+
+{{ site.data.books.library | size }} books in the library.
+
+<div id="library" style="display: none;">{{ site.data.books.library | jsonify }}</div>
+<div id="wishlist" style="display: none;">{{ site.data.books.wishlist | jsonify }}</div>
+
+<table class="books">
+</table>
