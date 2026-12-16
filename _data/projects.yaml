@@ -19,14 +19,14 @@
     author: Magnific
     link: https://www.flaticon.com/free-icon/gallery_1375106
   link: /gallery
-- id: suguru
-  title: Suguru
+- id: tectonic
+  title: Tectonic
   description: A Jigsaw Sudoku puzzle <br> (a.k.a. Tectonic or Suguru)
-  image: /assets/images/projects/suguru.png
+  image: /assets/images/projects/tectonic.png
   image-source:
     author: Freepik
     link: https://www.flaticon.com/free-icon/sudoku_3269927
-  link: https://sarajuhosova.com/suguru/
+  link: https://sarajuhosova.com/tectonic/
 # - id: graffe
 #   title: GRaffe
 #   description: A graph definition language
