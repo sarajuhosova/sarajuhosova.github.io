@@ -2544,3 +2544,23 @@
       - "Science Fiction"
     format: paperback
     language: en
+- title: "Radičová"
+  authors:
+    - "Peter Bárdy"
+  metadata:
+    genres:
+      - "Politics"
+    format: hardcover
+    language: sk
+    comment: |
+      from mom for Christmas 2026
+- title: "Zuzana Čaputová - Odvaha z ľudskosti"
+  authors:
+    - "Peter Bárdy"
+  metadata:
+    genres:
+      - "Politics"
+    format: hardcover
+    language: sk
+    comment: |
+      from mom for Christmas 2026
