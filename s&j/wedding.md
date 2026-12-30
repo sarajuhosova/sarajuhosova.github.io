@@ -14,7 +14,7 @@ At a slight spur of the moment, we would love to welcome you at **our wedding**!
 📍 Delft, The Netherlands
 
 ### 💍 Ceremony
-The official ceremony will take place in [*Stadhuis Delft*](https://maps.app.goo.gl/ekhRULsrkFuSzVKA6?g_st=ic) at 17:45.
+The official ceremony will take place in [*Stadhuis Delft*](https://maps.app.goo.gl/SYf5PXiKFJfbQ6CD7) at 17:45.
 
 <p class="calendar">
     <a href="./ceremony.ics">Download the digital calendar event here!</a>
@@ -22,10 +22,8 @@ The official ceremony will take place in [*Stadhuis Delft*](https://maps.app.goo
 </p>
 
 ### 🍻 Reception
-The celebratory Dutch-style “borrel” will take place at [**the pop-up location** of *De Gist*](https://maps.app.goo.gl/DbZqGS2hj94QVRSX9?g_st=ic) from 19:00 until 1:00.
-We will provide drinks and snacks.
-
-⚠️ **Warning:** The reception is at the **pop-up location** of *De Gist* on [Burgwal 18](https://maps.app.goo.gl/DbZqGS2hj94QVRSX9?g_st=ic).
+The celebrations will be held in the [*cellar of the Koornbeurs*](https://maps.app.goo.gl/tf5PwNcMZ6NwcWLz7) from 19:00 until 1:00.
+We will provide drinks, pizzas, and snacks.
 
 <p class="calendar">
     <a href="./reception.ics">Download the digital calendar event here!</a>

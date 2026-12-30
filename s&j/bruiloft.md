@@ -12,7 +12,7 @@ Het is redelijk spontaan, maar we willen jullie graag uitnodigen voor **onze bru
 📍 Delft
 
 ### 💍 Ceremonie
-De officiële ceremonie vindt plaats op het [*Stadhuis van Delft*](https://maps.app.goo.gl/ekhRULsrkFuSzVKA6?g_st=ic) om 17:45.
+De officiële ceremonie vindt plaats op het [*Stadhuis van Delft*](https://maps.app.goo.gl/SYf5PXiKFJfbQ6CD7) om 17:45.
 
 <p class="calendar">
     <a href="./ceremony.ics">Download hier het event voor in je digitale agenda!</a>
@@ -20,11 +20,9 @@ De officiële ceremonie vindt plaats op het [*Stadhuis van Delft*](https://maps.
 </p>
 
 ### 🍻 Receptie
-De receptie/borrel vindt plaats in de [**pop-up locatie** van *De Gist*](https://maps.app.goo.gl/DbZqGS2hj94QVRSX9?g_st=ic).
+De receptie vindt plaats in de [*kelder van de Koornbeurs*](https://maps.app.goo.gl/tf5PwNcMZ6NwcWLz7).
 We starten rond 19:00, en kunnen tot rond 1:00 blijven.
 Wij zorgen voor de hapjes en de drankjes.
-
-⚠️ **Waarschuwing:** De receptie vindt plaats in de **pop-up location** van *De Gist* op [Burgwal 18](https://maps.app.goo.gl/DbZqGS2hj94QVRSX9?g_st=ic).
 
 <p class="calendar">
     <a href="./reception.ics">Download hier het event voor in je digitale agenda!</a>

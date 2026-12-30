@@ -12,7 +12,7 @@ Tak trošku spontánne by sme Vás radi privítali na **našej svadbe**! 🤍
 📍 Delft, Holandsko
 
 ### 💍 Obrad
-Obrad sa bude konať v [*Stadhuis Delft*](https://maps.app.goo.gl/ekhRULsrkFuSzVKA6?g_st=ic) o 17:45.
+Obrad sa bude konať v [*Stadhuis Delft*](https://maps.app.goo.gl/SYf5PXiKFJfbQ6CD7) o 17:45.
 
 <p class="calendar">
     <a href="./ceremony.ics">Tu si stiahnite udalosť do digitálneho kalendára!</a>
@@ -20,8 +20,8 @@ Obrad sa bude konať v [*Stadhuis Delft*](https://maps.app.goo.gl/ekhRULsrkFuSzV
 </p>
 
 ### 🍻 Oslava
-Tento “borrel” v holandskom štýle sa bude konať na [*Burgwal 18*](https://maps.app.goo.gl/DbZqGS2hj94QVRSX9?g_st=ic) od 19:00 do 1:00.
-Budú tam pre Vás nápoje a krčmové jedlo (na štýľ hranoliek).
+Oslava sa bude konať v [*pivnici Koornbeurs*](https://maps.app.goo.gl/tf5PwNcMZ6NwcWLz7) od 19:00 do 1:00.
+Budú tam pre Vás nápoje, pizza a občerstvenie.
 
 <p class="calendar">
     <a href="./reception.ics">Tu si stiahnite udalosť do digitálneho kalendára!</a>
